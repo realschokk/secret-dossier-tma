@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="wkA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b2e"/>
+      <stop offset="100%" stop-color="#12101a"/>
+    </linearGradient>
+    <radialGradient id="proj" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#wkA)"/>
+  <circle cx="240" cy="145" r="160" fill="url(#proj)"/>
+  <!-- Screen -->
+  <rect x="90" y="48" width="300" height="170" rx="12" fill="#2e294e" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="108" y="64" width="264" height="138" rx="6" fill="#0f172a"/>
+  <polygon points="222,108 222,158 268,133" fill="#fbbf24"/>
+  <!-- Popcorn & Couch -->
+  <path d="M120 265 L140 218 L184 218 L200 265 Z" fill="#ef4444"/>
+  <rect x="148" y="218" width="14" height="47" fill="#fef2f2"/>
+  <circle cx="144" cy="212" r="12" fill="#fef08a"/>
+  <circle cx="162" cy="206" r="14" fill="#fde047"/>
+  <circle cx="180" cy="212" r="12" fill="#fef08a"/>
+  <!-- Blanket -->
+  <rect x="230" y="218" width="140" height="54" rx="18" fill="#c084fc" opacity="0.85"/>
+  <text x="240" y="328" text-anchor="middle" fill="#fed7aa" font-family="monospace" font-size="16" letter-spacing="2">РЕЖИМ: ПЛЕД И КИНО</text>
+</svg>

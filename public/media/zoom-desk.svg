@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e2028"/>
+      <stop offset="100%" stop-color="#13151b"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="28%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Background wall -->
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <rect width="800" height="600" fill="url(#lampGlow)"/>
+
+  <!-- Desk surface -->
+  <rect x="0" y="410" width="800" height="190" fill="#4a3525"/>
+  <rect x="0" y="410" width="800" height="12" fill="#5e4430"/>
+
+  <!-- Monitor -->
+  <rect x="220" y="130" width="340" height="215" rx="14" fill="#0f172a" stroke="#475569" stroke-width="8"/>
+  <rect x="372" y="345" width="36" height="65" fill="#334155"/>
+  <rect x="330" y="400" width="120" height="14" rx="5" fill="#475569"/>
+  <!-- Code lines on monitor -->
+  <rect x="248" y="160" width="110" height="10" rx="5" fill="#38bdf8"/>
+  <rect x="248" y="184" width="180" height="10" rx="5" fill="#a78bfa"/>
+  <rect x="268" y="208" width="140" height="10" rx="5" fill="#34d399"/>
+  <rect x="268" y="232" width="210" height="10" rx="5" fill="#f472b6"/>
+  <rect x="248" y="256" width="90" height="10" rx="5" fill="#fbbf24"/>
+
+  <!-- Sticky note on monitor -->
+  <rect x="485" y="275" width="54" height="54" rx="4" fill="#fde047" transform="rotate(-6 512 302)"/>
+  <line x1="496" y1="292" x2="528" y2="288" stroke="#854d0e" stroke-width="3"/>
+  <line x1="498" y1="306" x2="524" y2="302" stroke="#854d0e" stroke-width="3"/>
+
+  <!-- Desk lamp on left -->
+  <path d="M95 410 L130 220 L185 180" stroke="#94a3b8" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <ellipse cx="95" cy="410" rx="44" ry="10" fill="#64748b"/>
+  <path d="M165 162 L218 190 L194 218 L156 188 Z" fill="#e2e8f0"/>
+
+  <!-- Keyboard -->
+  <rect x="260" y="455" width="260" height="72" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="3"/>
+  <rect x="278" y="472" width="224" height="12" rx="3" fill="#475569"/>
+  <rect x="278" y="492" width="224" height="12" rx="3" fill="#475569"/>
+  <rect x="330" y="510" width="120" height="10" rx="3" fill="#f43f5e"/>
+
+  <!-- FOCUS TARGET (x: ~640, y: ~375 -> 80% 62%): Cactus with cool sunglasses in a mug! -->
+  <g id="secret-cactus" transform="translate(645 360)">
+    <!-- Pot -->
+    <path d="M-42 20 L42 20 L32 82 L-32 82 Z" fill="#d97706" stroke="#78350f" stroke-width="4"/>
+    <rect x="-46" y="10" width="92" height="16" rx="5" fill="#f59e0b" stroke="#78350f" stroke-width="4"/>
+    <!-- Cactus body -->
+    <rect x="-24" y="-68" width="48" height="82" rx="24" fill="#16a34a" stroke="#14532d" stroke-width="4"/>
+    <!-- Arms -->
+    <path d="M-24 -26 C-46 -26 -46 -52 -36 -52 C-28 -52 -28 -36 -24 -36" fill="#16a34a" stroke="#14532d" stroke-width="4"/>
+    <path d="M24 -16 C48 -16 48 -46 36 -46 C28 -46 28 -28 24 -28" fill="#16a34a" stroke="#14532d" stroke-width="4"/>
+    <!-- Cool Sunglasses -->
+    <rect x="-22" y="-44" width="18" height="12" rx="3" fill="#09090b"/>
+    <rect x="4" y="-44" width="18" height="12" rx="3" fill="#09090b"/>
+    <line x1="-4" y1="-40" x2="4" y2="-40" stroke="#09090b" stroke-width="3"/>
+    <line x1="-18" y1="-41" x2="-10" y2="-36" stroke="#ffffff" stroke-width="2"/>
+    <line x1="8" y1="-41" x2="16" y2="-36" stroke="#ffffff" stroke-width="2"/>
+    <!-- Smile -->
+    <path d="M-7 -22 Q0 -16 7 -22" fill="none" stroke="#14532d" stroke-width="3" stroke-linecap="round"/>
+    <!-- Tiny flower on top -->
+    <circle cx="0" cy="-73" r="8" fill="#f43f5e"/>
+    <circle cx="0" cy="-73" r="3" fill="#fde047"/>
+  </g>
+
+  <!-- Coffee mug on left -->
+  <rect x="115" y="452" width="76" height="84" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M191 468 C215 468 215 516 191 516" fill="none" stroke="#f8fafc" stroke-width="10"/>
+  <path d="M142 486 C142 478 153 478 153 486 C153 478 164 478 164 486 C164 497 153 505 153 505 C153 505 142 497 142 486 Z" fill="#e11d48"/>
+  <path d="M138 438 Q130 416 144 398 M160 436 Q152 414 166 396" stroke="#e2e8f0" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.65"/>
+</svg>

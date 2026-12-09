@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="bgB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172426"/>
+      <stop offset="100%" stop-color="#0d1415"/>
+    </linearGradient>
+    <radialGradient id="glowB" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bgB)"/>
+  <circle cx="240" cy="175" r="165" fill="url(#glowB)"/>
+  <!-- Bowl -->
+  <ellipse cx="240" cy="210" rx="118" ry="38" fill="#e2e8f0"/>
+  <path d="M122 210 C128 282 352 282 358 210 Z" fill="#cbd5e1"/>
+  <ellipse cx="240" cy="202" rx="104" ry="30" fill="#fef3c7"/>
+  <!-- Toppings -->
+  <circle cx="205" cy="196" r="14" fill="#6366f1"/>
+  <circle cx="222" cy="184" r="11" fill="#4f46e5"/>
+  <circle cx="272" cy="198" r="13" fill="#f43f5e"/>
+  <ellipse cx="244" cy="206" rx="18" ry="10" fill="#fef08a"/>
+  <path d="M275 170 Q296 150 308 175 Q286 188 275 170 Z" fill="#10b981"/>
+  <!-- Herbal Tea -->
+  <rect x="366" y="128" width="52" height="58" rx="10" fill="#f8fafc"/>
+  <path d="M418 140 C436 140 436 172 418 172" fill="none" stroke="#f8fafc" stroke-width="6"/>
+  <path d="M384 114 Q378 96 390 82 M400 112 Q394 94 406 80" stroke="#a7f3d0" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="240" y="328" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="16" letter-spacing="2">УЛИКА #Б · ПП И ДИСЦИПЛИНА</text>
+</svg>

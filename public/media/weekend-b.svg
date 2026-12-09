@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="wkB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#wkB)"/>
+  <!-- City skyline -->
+  <rect x="42" y="140" width="46" height="120" fill="#1e293b"/>
+  <rect x="98" y="105" width="56" height="155" fill="#334155"/>
+  <rect x="164" y="128" width="48" height="132" fill="#1e293b"/>
+  <rect x="278" y="96" width="60" height="164" fill="#334155"/>
+  <rect x="348" y="132" width="54" height="128" fill="#1e293b"/>
+  <!-- Windows -->
+  <rect x="112" y="124" width="10" height="12" fill="#38bdf8"/>
+  <rect x="132" y="148" width="10" height="12" fill="#f472b6"/>
+  <rect x="292" y="118" width="12" height="14" fill="#fbbf24"/>
+  <rect x="314" y="152" width="12" height="14" fill="#38bdf8"/>
+  <!-- Moon -->
+  <circle cx="238" cy="74" r="24" fill="#fde68a"/>
+  <!-- Road -->
+  <polygon points="0,360 175,248 305,248 480,360" fill="#090d16"/>
+  <line x1="240" y1="256" x2="240" y2="352" stroke="#f59e0b" stroke-width="5" stroke-dasharray="16 14"/>
+  <text x="240" y="336" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="16" letter-spacing="2">РЕЖИМ: НОЧНОЙ ДВИЖ</text>
+</svg>
